@@ -1,18 +1,17 @@
 {
   "username": "phuc05112005",
   "name": "phucle",
-  "role": "Backend Java Developer & AI Researcher (3D Brain Tumor Segmentation)",
-  "location": "Ho Chi Minh City, Vietnam",
+  "role": "Java Backend & AI Enthusiast",  "location": "Ho Chi Minh City, Vietnam",
   "avatar": {
     "file": "avatar.jpg",
     "crop": { "centerX": 0.507, "centerY": 0.325, "width": 0.66 },
     "backgroundThreshold": 224
   },
   "about": [
-    { "message": "building: AI research on 3D brain tumor segmentation (BraTS 2021)", "date": "now" },
-    { "message": "learning: Java backend, Python, and C#", "date": "now" },
-    { "message": "shipped: deployed apple-repair-serviceservice to taocare.ddns.net and built group_fund", "date": "", "repo": "apple-repair-serviceservice" },
-    { "message": "init: started coding in 2024", "date": "2024" }
+    { "message": "building: working on 3D brain tumor segmentation (BraTS 2021) and web apps", "date": "now" },
+    { "message": "learning: Java backend, Python, C#, and deep learning", "date": "now" },
+    { "message": "shipped: taocare.ddns.net (Apple repair service app) and group_fund", "date": "", "repo": "apple-repair-serviceservice" },
+    { "message": "init: started coding", "date": "2024" }
   ],
   "stack": [
     { "name": "Java", "icon": "openjdk" },
