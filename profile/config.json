@@ -1,0 +1,47 @@
+{
+  "username": "phuc05112005",
+  "name": "phucle",
+  "role": "Backend Java Developer & AI Researcher (3D Brain Tumor Segmentation)",
+  "location": "Ho Chi Minh City, Vietnam",
+  "avatar": {
+    "file": "avatar.jpg",
+    "crop": { "centerX": 0.507, "centerY": 0.325, "width": 0.66 },
+    "backgroundThreshold": 224
+  },
+  "about": [
+    { "message": "building: AI research on 3D brain tumor segmentation (BraTS 2021)", "date": "now" },
+    { "message": "learning: Java backend, Python, and C#", "date": "now" },
+    { "message": "shipped: deployed apple-repair-serviceservice to taocare.ddns.net and built group_fund", "date": "", "repo": "apple-repair-serviceservice" },
+    { "message": "init: started coding in 2024", "date": "2024" }
+  ],
+  "stack": [
+    { "name": "Java", "icon": "openjdk" },
+    { "name": "Python", "icon": "python" },
+    { "name": "C#", "icon": "csharp" },
+    { "name": "HTML", "icon": "html5" },
+    { "name": "CSS", "icon": "css" },
+    { "name": "JavaScript", "icon": "javascript" },
+    { "name": "Git", "icon": "git" },
+    { "name": "GitHub", "icon": "github" },
+    { "name": "Figma", "icon": "figma" },
+    { "name": "PlantUML", "icon": "plantuml" },
+    { "name": "GIS", "icon": "gis" },
+    { "name": "Deep Learning", "icon": "deeplearning" },
+    { "name": "Docker", "icon": "docker" },
+    { "name": "Linux", "icon": "linux" }
+  ],
+  "projects": [
+    { "name": "brats2021-selective-refinement", "url": "https://github.com/phuc05112005/brats2021-selective-refinement", "description": "AI research project on 3D brain tumor segmentation using selective refinement.", "language": "Python", "tags": ["AI", "3D-Segmentation", "BraTS2021"] },
+    { "name": "apple-repair-serviceservice", "url": "https://github.com/phuc05112005/apple-repair-serviceservice", "description": "Full-stack Apple repair service management web app deployed at taocare.ddns.net.", "language": "Java", "tags": ["Backend", "Deployed", "WebApp"] },
+    { "name": "group_fund", "url": "https://github.com/phuc05112005/group_fund", "description": "Group fund management application for tracking shared expenses and contributions.", "language": "Java", "tags": ["Finance", "Management", "WebApp"] },
+    { "name": "urban_analysis_hcm", "url": "https://github.com/phuc05112005/urban_analysis_hcm", "description": "Urbanization change analysis tool for Ho Chi Minh City.", "language": "Python", "tags": ["GIS", "urban-analysis", "python"] }
+  ],
+  "links": [
+    { "label": "GitHub", "url": "https://github.com/phuc05112005", "icon": "github" },
+    { "label": "Email", "url": "mailto:phuc052005@gmail.com", "icon": "email" }
+  ],
+  "colors": {
+    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B0F"], "portrait": ["#F7C6BF", "#F4A8A0", "#F08A80", "#E8504D", "#E1141A", "#9A0B0F", "#4A0507"] },
+    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#241315", "#4F1719", "#8E1A1D", "#E1141A", "#F7867D"], "portrait": ["#341315", "#58171A", "#861A1E", "#B8181D", "#E1141A", "#F08A80", "#FBD9D4"] }
+  }
+}
