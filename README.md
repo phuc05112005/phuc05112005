@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Java, Python, C#, HTML, CSS, JavaScript, Git, GitHub, Figma, PlantUML, GIS, Deep Learning, Docker, Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: HTML, CSS, Python, TypeScript, Dockerfile, JavaScript, C#, Java, Jupyter Notebook, Shell, PowerShell, Kotlin, Swift, Objective-C, Dart, CMake, C++, C, Git, GitHub, Figma, PlantUML, GIS, Deep Learning, Docker, Linux"></picture>
 </p>
 
 <p align="center">
@@ -19,19 +19,6 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/streak-dark.svg"><img src="profile/cards/streak-light.svg" width="100%" alt="Contribution graph with current and longest streak"></picture>
-</p>
-
-<p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/projects-heading-dark.svg"><img src="profile/cards/projects-heading-light.svg" width="100%" alt="Projects"></picture>
-</p>
-
-<p align="center">
-<a href="https://github.com/phuc05112005/brats2021-selective-refinement"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-brats2021-selective-refinement-dark.svg"><img src="profile/cards/project-brats2021-selective-refinement-light.svg" width="49%" alt="brats2021-selective-refinement: AI research project on 3D brain tumor segmentation using selective refinement."></picture></a>
-<a href="https://github.com/phuc05112005/apple-repair-serviceservice"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-apple-repair-serviceservice-dark.svg"><img src="profile/cards/project-apple-repair-serviceservice-light.svg" width="49%" alt="apple-repair-serviceservice: Full-stack Apple repair service management web app deployed at taocare.ddns.net."></picture></a>
-</p>
-<p align="center">
-<a href="https://github.com/phuc05112005/group_fund"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-group-fund-dark.svg"><img src="profile/cards/project-group-fund-light.svg" width="49%" alt="group_fund: Group fund management application for tracking shared expenses and contributions."></picture></a>
-<a href="https://github.com/phuc05112005/urban_analysis_hcm"><picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/project-urban-analysis-hcm-dark.svg"><img src="profile/cards/project-urban-analysis-hcm-light.svg" width="49%" alt="urban_analysis_hcm: Urbanization change analysis tool for Ho Chi Minh City."></picture></a>
 </p>
 
 <p align="center">
