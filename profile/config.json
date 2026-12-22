@@ -40,7 +40,22 @@
     { "label": "Email", "url": "mailto:phuc052005@gmail.com", "icon": "email" }
   ],
   "colors": {
-    "light": { "card": "#FBF3EC", "border": "#EAD3CC", "text": "#1E0B0C", "muted": "#7A5E5A", "squares": ["#F1E2DD", "#F7C6BF", "#F08A80", "#E1141A", "#9A0B0F"], "portrait": ["#F7C6BF", "#F4A8A0", "#F08A80", "#E8504D", "#E1141A", "#9A0B0F", "#4A0507"] },
-    "dark": { "card": "#140A0B", "border": "#2E1A1C", "text": "#FBF3EC", "muted": "#A98F8B", "squares": ["#241315", "#4F1719", "#8E1A1D", "#E1141A", "#F7867D"], "portrait": ["#341315", "#58171A", "#861A1E", "#B8181D", "#E1141A", "#F08A80", "#FBD9D4"] }
+    "light": {
+      "card": "#F4FBF6",
+      "border": "#D1EBD8",
+      "text": "#0D2315",
+      "muted": "#51705C",
+      "squares": ["#E3F2E7", "#9BE9A8", "#40C463", "#30A14E", "#216E39"],
+      "portrait": ["#D3F5DA", "#9BE9A8", "#65D57C", "#40C463", "#30A14E", "#216E39", "#0E361B"]
+    },
+    "dark": {
+      "card": "#0D1510",
+      "border": "#1F3527",
+      "text": "#E6F4EA",
+      "muted": "#82A38C",
+      "squares": ["#16241B", "#0E4429", "#006D32", "#26A641", "#39D353"],
+      "portrait": ["#13261A", "#0E4429", "#176135", "#006D32", "#26A641", "#39D353", "#C2F5CB"]
+    }
+  }
   }
 }
