@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: HTML, CSS, Python, TypeScript, Dockerfile, JavaScript, C#, Java, Jupyter Notebook, Shell, PowerShell, Kotlin, Swift, Objective-C, Dart, CMake, C++, C, Git, GitHub, Figma, PlantUML, GIS, Deep Learning, Docker, Linux"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/stack-dark.svg"><img src="profile/cards/stack-light.svg" width="100%" alt="Tech stack: Python, HTML, CSS, TypeScript, Dockerfile, JavaScript, C#, Java, Jupyter Notebook, Shell, PowerShell, Kotlin, Swift, Objective-C, Dart, CMake, C++, C, Git, GitHub, Figma, PlantUML, GIS, Deep Learning, Docker, Linux"></picture>
 </p>
 
 <p align="center">
