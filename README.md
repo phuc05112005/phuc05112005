@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: building: working on 3D brain tumor segmentation (BraTS 2021) and web apps; learning: Java backend, Python, C#, and deep learning; shipped: taocare.ddns.net (Apple repair service app) and group_fund; init: started coding"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="profile/cards/about-dark.svg"><img src="profile/cards/about-light.svg" width="100%" alt="About me: building: Java-based web applications and backend systems; researching: 3D brain tumor segmentation with deep learning (BraTS 2021); exploring: C# / .NET and strengthening backend engineering skills; built: TáoCare (deployed) and Group Fund — full-stack web applications"></picture>
 </p>
 
 <p align="center">
