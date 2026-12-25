@@ -8,10 +8,23 @@
     "backgroundThreshold": 224
   },
   "about": [
-    { "message": "building: working on 3D brain tumor segmentation (BraTS 2021) and web apps", "date": "now" },
-    { "message": "learning: Java backend, Python, C#, and deep learning", "date": "now" },
-    { "message": "shipped: taocare.ddns.net (Apple repair service app) and group_fund", "date": "", "repo": "apple-repair-serviceservice" },
-    { "message": "init: started coding", "date": "2024" }
+    {
+      "message": "building: Java-based web applications and backend systems",
+      "date": "now"
+    },
+    {
+      "message": "researching: 3D brain tumor segmentation with deep learning (BraTS 2021)",
+      "date": "now"
+    },
+    {
+      "message": "exploring: C# / .NET and strengthening backend engineering skills",
+      "date": "now"
+    },
+    {
+      "message": "built: TáoCare (deployed) and Group Fund — full-stack web applications",
+      "date": "",
+      "repo": "apple-repair-serviceservice"
+    }
   ],
   "stack": [
     { "name": "Java", "icon": "openjdk" },
